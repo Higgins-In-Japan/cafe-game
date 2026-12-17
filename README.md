@@ -29,16 +29,6 @@ A simple classroom café game for practicing English ordering. One student is th
 5. The waiter taps the pay button. Each customer has 1,000 yen, unless No spending limit is on.
 6. Tap **Next customer**, or **Next waiter** to swap roles.
 
-### Which file should I use?
-
-| File | Description |
-|---|---|
-| `cafe-game-generic.html` | School-neutral version. Starts as "Our Café" with a generic red pay button. **Recommended for sharing.** |
-| `cafe-game-hoshigaoka.html` | Version with school branding (Hoshigaoka Pay button). |
-| `cafe-game.html` | Version with the Showa Pay button. |
-
-If this repository is public, you may prefer to upload only `cafe-game-generic.html`.
-
 ### Run it on your computer
 
 1. Download the HTML file (on GitHub, click the file, then the download icon).
@@ -48,7 +38,7 @@ On a Chromebook, open the **Files** app and double-click the downloaded file.
 
 ### Publish it with GitHub Pages (so students can open a link)
 
-1. Rename the file you want to use to **`index.html`**.
+1. Rename the HTML file to **`index.html`**.
 2. Create a new repository on GitHub and upload `index.html` (and this README if you like).
 3. Go to **Settings → Pages**.
 4. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose the **main** branch and the **/ (root)** folder, then click **Save**.
@@ -60,7 +50,7 @@ Test the link on a student device first, because some school networks block unfa
 
 - Settings (café name, pay button picture, spending limit) are saved **per device and browser**. If students use different Chromebooks, set them once on each one.
 - Everything is in one file. Images are embedded, so it works offline after loading.
-- The default pay button in the generic version looks like a QR-payment service button. It is for classroom use only. Please replace it with your own picture in Settings if you share the game publicly.
+- The default pay button looks like a QR-payment service button. It is for classroom use only. Please replace it with your own picture in Settings if you share the game publicly.
 - You can edit the menu: open the HTML file in a text editor and look for the `const M=[` list. Each line is `['id','emoji','English name','Japanese name',price,'Category']`.
 
 ---
@@ -92,16 +82,6 @@ Test the link on a student device first, because some school networks block unfa
 5. 支払いボタンをタップします。お客さんは1,000円を持っています（「お金の上限なし」の場合を除く）。
 6. **「つぎのお客さん」**、または役割を交代する **「つぎの店員さん」** をタップします。
 
-### どのファイルを使えばいい？
-
-| ファイル | 説明 |
-|---|---|
-| `cafe-game-generic.html` | 学校名なしの汎用版。「Our Café」と赤い支払いボタンで始まります。**公開・共有にはこちらがおすすめ。** |
-| `cafe-game-hoshigaoka.html` | 学校の名前入り（Hoshigaoka Pay）のボタン版。 |
-| `cafe-game.html` | Showa Payのボタン版。 |
-
-リポジトリを公開する場合は、`cafe-game-generic.html` だけをアップロードするのがおすすめです。
-
 ### パソコンで使う
 
 1. HTMLファイルをダウンロードします（GitHubでファイルを開き、ダウンロードのアイコンをクリック）。
@@ -111,7 +91,7 @@ Chromebookの場合は、**ファイル**アプリからダウンロードした
 
 ### GitHub Pagesで公開する（生徒がリンクから遊べるように）
 
-1. 使いたいファイルの名前を **`index.html`** に変更します。
+1. HTMLファイルの名前を **`index.html`** に変更します。
 2. GitHubで新しいリポジトリを作り、`index.html`（と、必要ならこのREADME）をアップロードします。
 3. **Settings → Pages** を開きます。
 4. **Build and deployment** の **Source** を *Deploy from a branch* にし、**main** ブランチと **/ (root)** フォルダを選んで **Save** をクリックします。
@@ -123,5 +103,5 @@ Chromebookの場合は、**ファイル**アプリからダウンロードした
 
 - 設定（お店の名前・支払いボタンの画像・お金の上限）は、**端末とブラウザごと**に保存されます。生徒が別々のChromebookを使う場合は、それぞれで設定してください。
 - すべて1つのファイルに入っていて、画像も埋め込まれています。一度読み込めばオフラインでも動きます。
-- 汎用版の初期の支払いボタンは、実在するQR決済サービスのボタンに似せたものです。授業での利用を想定しています。ゲームを広く公開する場合は、設定で自分の画像に差し替えてください。
+- 初期の支払いボタンは、実在するQR決済サービスのボタンに似せたものです。授業での利用を想定しています。ゲームを広く公開する場合は、設定で自分の画像に差し替えてください。
 - メニューは編集できます。HTMLファイルをテキストエディタで開き、`const M=[` から始まる一覧を探してください。1行が `['id','絵文字','英語名','日本語名',値段,'カテゴリ']` の形式です。
